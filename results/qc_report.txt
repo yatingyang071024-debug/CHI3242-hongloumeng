@@ -1,0 +1,84 @@
+CHI3242《红楼梦》前70回人物标志词分析 —— 自检报告
+========================================================
+
+[1] 语料来源
+  实际来源：在线下载：https://raw.githubusercontent.com/LouYu2015/analysis_on_the_story_of_a_stone/master/hlm.txt
+  备注：原计划取材中文维基文库（zh.wikisource.org），本抓取环境不可达，
+  改用上述 GitHub 公开仓库的 120 回 UTF-8 文本；未引用维基文库 URL。
+  在线下载成功：True
+
+[2] 回目覆盖（1–70 回）
+  全书识别回目行：99
+  成功切分：70 回
+  缺失回目：无（1–70 全覆盖）
+  全覆盖：是
+
+[3] 引号配对
+  左引号 “ ：7080；右引号 ” ：7080
+  配对差值：0
+  提取引号段：7080；空段：0
+
+[4] 对白归属分布
+  归属到目标人物：3658 段
+  UNKNOWN（不进入统计）：3422 段
+    林黛玉：464 段，2241 词
+    贾宝玉：1242 段，6963 词
+    薛宝钗：423 段，3854 词
+    王熙凤：712 段，5934 词
+    贾母：460 段，2956 词
+    袭人：357 段，2370 词
+
+[5] 各人物显著标志词（p<0.05 且相对多用）
+  林黛玉：显著词 89 个；Top5：姑娘、丫头、舅母、姨妈、舅舅
+  贾宝玉：显著词 86 个；Top5：姐姐、宝姐姐、林妹妹、袭人、妹妹
+  薛宝钗：显著词 132 个；Top5：宝兄弟、哥哥、姨娘、学问、投井
+  王熙凤：显著词 121 个；Top5：老祖宗、银子、太太、嫂子、主子
+  贾母：显著词 140 个；Top5：老太太、宝玉、姨太太、孩子、凤丫头
+  袭人：显著词 116 个；Top5：姑娘、太太、二爷、老爷、打发
+
+[6] 名段抽查记录
+  第3回「我来迟了，不曾迎接远客。…」
+    预期：王熙凤（正文以“有人笑声”引入，未点名）；管线归属：UNKNOWN；结论：未误归（说话人非目标人物/称呼词未被当作说话人，落 UNKNOWN）
+  第3回「天下真有这样标致的人物，我今儿才算见了。况且这通身的气派，竟…」
+    预期：王熙凤（正文作“这熙凤”，前缀句内归属）；管线归属：王熙凤；结论：归属正确
+  第33回「糊涂东西，也不睁开眼瞧瞧。打的这么个样儿，还要搀着走！还不快…」
+    预期：王熙凤（原文“凤姐便骂道”）；管线归属：王熙凤；结论：归属正确
+  第70回「大家就要桃花诗一百韵。…」
+    预期：林黛玉（原文“黛玉便说”）；管线归属：林黛玉；结论：归属正确
+  第70回「使不得。从来桃花诗最多，纵作了，必落套，比不得你这一首古风。…」
+    预期：薛宝钗（原文“宝钗道”）；管线归属：薛宝钗；结论：归属正确
+  第3回「林姑娘到了。…」
+    预期：下人回禀、称呼林黛玉；说话人非目标人物，称呼词不得被当作说话人；管线归属：UNKNOWN；结论：未误归（说话人非目标人物/称呼词未被当作说话人，落 UNKNOWN）
+  第19回「宝二爷来了。…」
+    预期：下人嚷道、称呼贾宝玉；说话人非目标人物，称呼词不得被当作说话人；管线归属：UNKNOWN；结论：未误归（说话人非目标人物/称呼词未被当作说话人，落 UNKNOWN）
+
+[7] 中文字体校验
+  解析字体文件：/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
+  字体命中：是
+  缺字清单：无
+
+[8] 产物绝对路径
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/data/dialogues.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/data/dialogues_sample.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_all.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/character_summary.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/corpus_stats.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/qc_report.txt
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_林黛玉.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_贾宝玉.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_薛宝钗.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_王熙凤.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_贾母.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/keywords_袭人.csv
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_林黛玉.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_贾宝玉.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_薛宝钗.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_王熙凤.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_贾母.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_袭人.png
+  /home/user/Doubao/chats/38455580058162434/chi3242-hongloumeng/results/figures/keywords_top15_four_main.png
+
+[9] 已知局限（详见 README.md）
+  - 被说话人打断/跨段的引号存在边界误差；缺引号或缺冒号的台词会漏切；
+  - 诗词、书名、称号等非对白引号多落入 UNKNOWN；
+  - 次要人物未能归入别名表，其台词随 UNKNOWN 一并排除出背景语料。

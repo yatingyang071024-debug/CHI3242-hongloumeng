@@ -1,0 +1,8 @@
+# CHI3242 项目依赖（版本宽松，不锁死；复现时以当前可用版本为准）
+jieba>=0.42
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+statsmodels>=0.14
+fonttools>=4.0
